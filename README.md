@@ -2,7 +2,7 @@
 
 Full-stack developer, with most of my time spent on the backend. I work at DUX Digital on ANTI, a fintech for the creator economy that advances contracts by analyzing the payer instead of the creator's credit score — which brings concrete engineering problems: counterparty risk analysis, short settlement windows, regulatory requirements, payment integrations.
 
-I care about code that can be read six months later, APIs that don't surprise their consumers, and shipping things that hold up in production rather than in demos.
+I care about code that can be read six months later, APIs that don't surprise their consumers, and shipping things that hold up in production.
 
 Lately a lot of my work has been around MCP (Model Context Protocol) servers and integrating LLMs into products — including internal tooling and agents that make development faster.
 
