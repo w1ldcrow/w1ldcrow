@@ -6,12 +6,7 @@ I care about code that can be read six months later, APIs that don't surprise th
 
 Lately a lot of my work has been around MCP (Model Context Protocol) servers and integrating LLMs into products — including internal tooling and agents that make development faster.
 
-## What I'm focused on
-
-- Backend services in Python and Node.js/TypeScript — REST APIs, PostgreSQL, Docker, cloud deploys
-- Building and integrating MCP servers
-- LLM features that work in production, not just in demos
-- React and Next.js on the front end
+I spend most of my time building things I wish existed. :)”
 
 ## Tech
 
@@ -54,4 +49,4 @@ Lately a lot of my work has been around MCP (Model Context Protocol) servers and
 
 ## Where to find me
 
-[LinkedIn](https://www.linkedin.com/in/hyago-bitencourt-a832801a0/)
+[LinkedIn](https://www.linkedin.com/in/w1ldcrow/)
