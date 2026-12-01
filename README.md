@@ -1,10 +1,10 @@
 <h1 align="left">Hyago Bitencourt</h1>
 
-Full-stack developer, with most of my time spent on the backend. I work at DUX Digital on ANTI, a fintech for the creator economy that advances contracts by analyzing the payer instead of the creator's credit score — which brings concrete engineering problems: counterparty risk analysis, short settlement windows, regulatory requirements, payment integrations.
+Full-stack engineer, with most of my work focused on backend development. I work at DUX Digital on ANTI, a fintech for the creator economy.
 
-I care about code that can be read six months later, APIs that don't surprise their consumers, and shipping things that hold up in production.
+I care about code that remains easy to understand six months later, APIs whose behavior is predictable for their consumers, and building things that actually work in production.
 
-Lately a lot of my work has been around MCP (Model Context Protocol) servers and integrating LLMs into products — including internal tooling and agents that make development faster.
+Much of my recent work has involved multi-agent orchestration, MCP servers, LLM training, and integrating LLMs into products.
 
 I spend most of my time building things I wish existed. :)
 
