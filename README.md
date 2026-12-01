@@ -1,10 +1,11 @@
 <h1 align="left">Hyago Bitencourt</h1>
 
-Full-stack engineer, with most of my work focused on backend development. I work at DUX Digital on ANTI, a fintech for the creator economy.
+Full-stack engineer. I work at DUX Digital on ANTI, a fintech for the creator economy.
 
-I care about code that remains easy to understand six months later, APIs whose behavior is predictable for their consumers, and building things that actually work in production.
+I like keeping code simple and building things that actually work in production.
 
 Much of my recent work has involved multi-agent orchestration, MCP servers, LLM training, and integrating LLMs into products.
+
 
 I spend most of my time building things I wish existed. :)
 
