@@ -6,7 +6,7 @@ I care about code that can be read six months later, APIs that don't surprise th
 
 Lately a lot of my work has been around MCP (Model Context Protocol) servers and integrating LLMs into products — including internal tooling and agents that make development faster.
 
-I spend most of my time building things I wish existed. :)”
+I spend most of my time building things I wish existed. :)
 
 ## Tech
 
